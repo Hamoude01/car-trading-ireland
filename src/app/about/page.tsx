@@ -9,7 +9,8 @@ import {
   ArrowRight,
   MessageCircle,
 } from "lucide-react";
-import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
+import { FacebookIcon, InstagramIcon, TikTokIcon } from "@/components/SocialIcons";
+import { FACEBOOK_PAGE, FACEBOOK_PROFILE, INSTAGRAM_PAGE, TIKTOK_PAGE, WHATSAPP_LINK } from "@/lib/socialLinks";
 
 export default function AboutPage() {
   return (
@@ -149,9 +150,9 @@ export default function AboutPage() {
             We&apos;re active across multiple platforms. Reach out or follow us
             anywhere:
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-4 mx-auto">
             <a
-              href="https://wa.me/353877110508"
+              href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 bg-[#25D366]/5 hover:bg-[#25D366]/10 border border-[#25D366]/20 px-5 py-4 rounded-xl transition-colors"
@@ -160,7 +161,7 @@ export default function AboutPage() {
               <span className="font-semibold">WhatsApp</span>
             </a>
             <a
-              href="https://www.facebook.com/share/1G3xANNdoR/"
+              href={FACEBOOK_PROFILE}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 bg-[#1877F2]/5 hover:bg-[#1877F2]/10 border border-[#1877F2]/20 px-5 py-4 rounded-xl transition-colors"
@@ -169,24 +170,31 @@ export default function AboutPage() {
               <span className="font-semibold">Facebook</span>
             </a>
             <a
-              href="https://www.instagram.com/h_mou_de"
+              href={FACEBOOK_PAGE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-3 bg-[#1877F2]/5 hover:bg-[#1877F2]/10 border border-[#1877F2]/20 px-5 py-4 rounded-xl transition-colors"
+            >
+              <FacebookIcon className="w-6 h-6 text-[#1877F2]" />
+              <span className="font-semibold">Facebook Page</span>
+            </a>
+            <a
+              href={INSTAGRAM_PAGE}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 bg-[#E4405F]/5 hover:bg-[#E4405F]/10 border border-[#E4405F]/20 px-5 py-4 rounded-xl transition-colors"
             >
               <InstagramIcon className="w-6 h-6 text-[#E4405F]" />
-              <span className="font-semibold">Instagram</span>
+              <span className="font-semibold">Instagram Page</span>
             </a>
             <a
-              href="https://www.donedeal.ie"
+              href={TIKTOK_PAGE}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-3 bg-[#00b67a]/5 hover:bg-[#00b67a]/10 border border-[#00b67a]/20 px-5 py-4 rounded-xl transition-colors"
+              className="flex items-center justify-center gap-3 bg-black/5 hover:bg-black/10 border border-black/15 px-5 py-4 rounded-xl transition-colors"
             >
-              <div className="w-6 h-6 bg-[#00b67a] rounded text-white flex items-center justify-center text-xs font-bold">
-                DD
-              </div>
-              <span className="font-semibold">DoneDeal</span>
+              <TikTokIcon className="w-6 h-6" />
+              <span className="font-semibold">TikTok Page</span>
             </a>
           </div>
         </div>

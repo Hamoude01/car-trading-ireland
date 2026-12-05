@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import { logout as logoutInbox } from "@netlify/identity";
+import BuyerLeadInbox from "@/components/admin/BuyerLeadInbox";
 import {
   getCars,
   updateCarAvailabilityStatus,
@@ -88,9 +90,13 @@ export default function AdminDashboard() {
     }
   };
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
     logout();
-    router.push("/admin");
+    try {
+      await logoutInbox();
+    } finally {
+      router.push("/admin");
+    }
   };
 
   const handleSubmissionStatus = async (
@@ -635,6 +641,7 @@ export default function AdminDashboard() {
 
         {activeTab === "messages" && (
           <>
+            <BuyerLeadInbox />
             {/* Contact Messages Tab */}
             <div className="flex items-center justify-between mb-6">
               <h2 className="text-2xl font-bold">Contact Messages</h2>

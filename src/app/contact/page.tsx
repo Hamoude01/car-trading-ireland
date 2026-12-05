@@ -10,8 +10,9 @@ import {
   Clock,
   Loader2,
 } from "lucide-react";
-import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
+import { FacebookIcon, InstagramIcon, TikTokIcon } from "@/components/SocialIcons";
 import { createContactMessage } from "@/lib/carStore";
+import { FACEBOOK_PAGE, FACEBOOK_PROFILE, INSTAGRAM_PAGE, TIKTOK_HANDLE, TIKTOK_PAGE } from "@/lib/socialLinks";
 
 const WHATSAPP_NUMBER = "353877110508";
 
@@ -121,7 +122,7 @@ export default function ContactPage() {
 
               {/* Facebook */}
               <a
-                href="https://www.facebook.com/share/1G3xANNdoR/"
+                href={FACEBOOK_PROFILE}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 bg-[#1877F2]/5 border border-[#1877F2]/20 rounded-xl hover:bg-[#1877F2]/10 transition-colors mb-4"
@@ -141,7 +142,7 @@ export default function ContactPage() {
 
               {/* Instagram */}
               <a
-                href="https://www.instagram.com/h_mou_de"
+                href={INSTAGRAM_PAGE}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 bg-[#E4405F]/5 border border-[#E4405F]/20 rounded-xl hover:bg-[#E4405F]/10 transition-colors mb-4"
@@ -150,8 +151,8 @@ export default function ContactPage() {
                   <InstagramIcon className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="font-bold">Instagram</h3>
-                  <p className="text-gray-600 text-sm">@h_mou_de</p>
+                  <h3 className="font-bold">Instagram Page</h3>
+                  <p className="text-gray-600 text-sm">@hamoudecartrade</p>
                   <p className="text-[#E4405F] text-xs font-medium mt-0.5">
                     DM us on Instagram
                   </p>
@@ -161,10 +162,10 @@ export default function ContactPage() {
 
               {/* Facebook Page */}
               <a
-                href="https://www.facebook.com/share/1G3xANNdoR/"
+                href={FACEBOOK_PAGE}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 p-4 bg-gray-50 border border-border rounded-xl hover:bg-gray-100 transition-colors"
+                className="flex items-center gap-4 p-4 bg-gray-50 border border-border rounded-xl hover:bg-gray-100 transition-colors mb-4"
               >
                 <div className="w-12 h-12 bg-[#1877F2] rounded-xl flex items-center justify-center flex-shrink-0">
                   <FacebookIcon className="w-6 h-6 text-white" />
@@ -174,6 +175,21 @@ export default function ContactPage() {
                   <p className="text-gray-600 text-sm">
                     Visit our Facebook page
                   </p>
+                </div>
+                <ExternalLink className="w-4 h-4 text-gray-400 ml-auto" />
+              </a>
+              <a
+                href={TIKTOK_PAGE}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-4 bg-gray-50 border border-border rounded-xl hover:bg-gray-100 transition-colors"
+              >
+                <div className="w-12 h-12 bg-black rounded-xl flex items-center justify-center flex-shrink-0">
+                  <TikTokIcon className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <h3 className="font-bold">TikTok Page</h3>
+                  <p className="text-gray-600 text-sm">{TIKTOK_HANDLE}</p>
                 </div>
                 <ExternalLink className="w-4 h-4 text-gray-400 ml-auto" />
               </a>
