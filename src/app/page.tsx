@@ -3,6 +3,7 @@ import FeaturedCars from "@/components/FeaturedCars";
 import Reveal from "@/components/Reveal";
 import HeroParallax from "@/components/HeroParallax";
 import CinematicShowcase from "@/components/CinematicShowcase";
+import TikTokShowcase from "@/components/TikTokShowcase";
 import { ArrowRight, ShieldCheck, FileText, Search, Sparkles } from "lucide-react";
 
 const BRANDS = [
@@ -138,6 +139,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <TikTokShowcase />
 
       {/* ===== SELL WITH US ===== */}
       <section className="py-24">

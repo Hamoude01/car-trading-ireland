@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { MessageCircle, ArrowUp } from "lucide-react";
+import CarAssistant from "./CarAssistant";
+import { WHATSAPP_LINK } from "@/lib/socialLinks";
 
 export default function FloatingActions() {
   const [showTop, setShowTop] = useState(false);
@@ -25,8 +27,9 @@ export default function FloatingActions() {
       >
         <ArrowUp className="w-5 h-5" />
       </button>
+      <CarAssistant />
       <a
-        href="https://wa.me/353877110508"
+        href={WHATSAPP_LINK}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

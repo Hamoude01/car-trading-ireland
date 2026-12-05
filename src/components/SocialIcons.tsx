@@ -23,3 +23,11 @@ export function InstagramIcon({ className }: { className?: string }) {
     </svg>
   );
 }
+
+export function TikTokIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M16.6 0c.4 3.3 2.3 5.2 5.4 5.4v3.8c-1.8.2-3.4-.4-5.3-1.6v7.1c0 9-9.8 11.8-13.7 5.4C.5 16 2 8.7 10.1 8.4v4c-.6.1-1.3.2-1.9.5-1.9.6-2.9 1.8-2.6 3.7.6 3.7 7.3 4.8 6.8-2.5V0z" />
+    </svg>
+  );
+}

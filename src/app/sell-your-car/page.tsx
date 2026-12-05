@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { FacebookIcon } from "@/components/SocialIcons";
 import { createSubmission } from "@/lib/carStore";
+import { INSTAGRAM_PAGE } from "@/lib/socialLinks";
 
 export default function SellYourCarPage() {
   const [formData, setFormData] = useState({
@@ -417,7 +418,7 @@ export default function SellYourCarPage() {
                     Facebook
                   </a>{" "}|{" "}
                   <a
-                    href="https://www.instagram.com/h_mou_de"
+                    href={INSTAGRAM_PAGE}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#E4405F] font-semibold"

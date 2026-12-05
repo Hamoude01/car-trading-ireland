@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { MessageCircle, MapPin, Mail, Phone, Send } from "lucide-react";
 import { FacebookIcon, InstagramIcon } from "./SocialIcons";
+import { DEALER_EMAIL } from "@/lib/dealerContact";
+import { INSTAGRAM_PAGE } from "@/lib/socialLinks";
 
 export default function Footer() {
   return (
@@ -27,7 +29,7 @@ export default function Footer() {
                 <MessageCircle className="w-5 h-5" />
               </a>
               <a
-                href="https://www.instagram.com/h_mou_de"
+                href={INSTAGRAM_PAGE}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-gray-300 hover:border-accent hover:text-accent transition-colors"
@@ -95,7 +97,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-accent flex-shrink-0" />
-                <a href="mailto:hamoudemersar902@gmail.com" className="hover:text-accent transition-colors break-all">hamoudemersar902@gmail.com</a>
+                <a href={`mailto:${DEALER_EMAIL}`} className="hover:text-accent transition-colors break-all">{DEALER_EMAIL}</a>
               </li>
             </ul>
           </div>

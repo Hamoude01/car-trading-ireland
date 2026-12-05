@@ -29,6 +29,7 @@ import {
   Maximize2,
 } from "lucide-react";
 import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
+import { INSTAGRAM_PAGE } from "@/lib/socialLinks";
 
 export default function CarDetailPage() {
   const { id } = useParams<{ id: string }>();
@@ -463,7 +464,7 @@ export default function CarDetailPage() {
                       Message on Facebook
                     </a>
                     <a
-                      href="https://www.instagram.com/h_mou_de"
+                      href={INSTAGRAM_PAGE}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-center gap-2 w-full bg-gradient-to-r from-[#833AB4] via-[#E4405F] to-[#FCAF45] hover:opacity-90 text-white font-bold py-3 px-6 rounded-xl transition-opacity"
